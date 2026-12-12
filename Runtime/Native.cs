@@ -1,7 +1,8 @@
 using System;
 using System.Runtime.InteropServices;
+using Nox.Panels;
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	internal static class Native {
 		public const string LIB = "nox_panel";
 

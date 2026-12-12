@@ -1,7 +1,8 @@
 using System;
 using System.Collections.Generic;
+using Nox.Panels;
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	/// <summary>Registry of every open window, whatever its backend.</summary>
 	public static class WindowManager {
 		private static readonly Dictionary<Type, IWindowProvider> _open = new();

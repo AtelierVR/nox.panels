@@ -3,13 +3,14 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using Nox.CCK.Utils;
+using Nox.Panels;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Rendering;
 using UnityWindow = UnityEditor.EditorWindow;
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	/// <summary>Editor backed window provider: renders into a RenderTexture and shows it inside a dockable editor window.</summary>
 	public class EditorWindow : UnityWindow, IWindowProvider, IDisposable {
 		// ---------------------------------------------------------------- state

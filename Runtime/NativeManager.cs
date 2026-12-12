@@ -1,12 +1,13 @@
 using System.Collections.Generic;
 using System.Text;
 using Nox.CCK.Utils;
+using Nox.Panels;
 using UnityEngine;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	/// <summary>Drives the native backend: pumps its events, ticks the windows once per frame and keeps them alive across a domain reload.</summary>
 	internal static class NativeManager {
 		private static readonly Dictionary<int, NativeWindow> _windows = new();

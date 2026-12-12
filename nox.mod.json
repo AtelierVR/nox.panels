@@ -33,7 +33,7 @@
   "constraints": [],
   "entrypoints": {
     "main": [
-      "Nox.Panels.Main"
+      "Nox.Panels.Runtime.Main"
     ]
   }
 }

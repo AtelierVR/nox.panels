@@ -2,7 +2,7 @@ using Nox.CCK.Mods.Cores;
 using Nox.CCK.Mods.Initializers;
 using Nox.CCK.Mods.Libs;
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	public class Main : IMainModInitializer {
 		static ILibAPI _libs;
 

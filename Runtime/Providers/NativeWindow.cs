@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using Nox.Panels;
 #if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
 using System.Runtime.InteropServices;
 #endif
@@ -8,7 +9,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Rendering;
 
-namespace Nox.Panels {
+namespace Nox.Panels.Runtime {
 	public struct WindowDescription {
 		public string Title;
 		public int Width, Height;
