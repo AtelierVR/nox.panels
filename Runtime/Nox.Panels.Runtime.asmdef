@@ -2,7 +2,8 @@
     "name": "Nox.Panels.Runtime",
     "rootNamespace": "",
     "references": [
-        "Nox.CCK"
+        "Nox.CCK",
+        "Nox.Panels"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

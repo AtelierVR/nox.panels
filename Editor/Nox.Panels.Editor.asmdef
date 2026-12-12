@@ -3,7 +3,8 @@
   "rootNamespace": "",
   "references": [
     "Nox.CCK",
-    "Nox.Panels"
+    "Nox.Panels",
+    "Nox.Panels.Runtime"
   ],
   "includePlatforms": [
     "Editor"
