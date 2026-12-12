@@ -1,0 +1,6 @@
+{
+  "name": "nox.panels",
+  "displayName": "Nox - Panels",
+  "version": "1.0.0",
+  "description": "Native and editor window providers."
+}

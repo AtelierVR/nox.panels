@@ -1,0 +1,21 @@
+# This .gitignore file should be placed at the root of your Unity project directory
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+
+# Generated when the package is opened as a Unity project
+Library/
+Library.meta
+*.gen.csproj
+
+LICENSE.meta

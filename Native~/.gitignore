@@ -1,0 +1,29 @@
+# Build Cargo (le Cargo.lock est volontairement versionne : lib + xtask reproductibles)
+/target/
+**/target/
+
+# Sorties natives eventuellement copiees ici
+*.pdb
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.rlib
+*.rmeta
+
+# Editeurs / IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Rapports / profils
+*.profraw
+*.profdata
+flamegraph.svg
+perf.data*

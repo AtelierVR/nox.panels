@@ -1,0 +1,19 @@
+{
+  "name": "Nox.Panels.Editor",
+  "rootNamespace": "",
+  "references": [
+    "Nox.CCK",
+    "Nox.Panels"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

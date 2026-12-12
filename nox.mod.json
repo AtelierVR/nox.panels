@@ -1,0 +1,39 @@
+{
+  "type": "mod",
+  "id": "nox.panels",
+  "provides": [
+    "fr.hactazia.panels",
+    "panels"
+  ],
+  "name": "Panels",
+  "version": "1.0.0",
+  "description": "Native and editor window providers.",
+  "license": "GPL-3.0",
+  "icon": null,
+  "contact": {
+    "email": "hactazia@gmail.com",
+    "source": "https://github.com/AtelierVR/nox.panels",
+    "website": "https://nox.hactazia.fr/",
+    "issues": "https://github.com/AtelierVR/nox.panels/issues"
+  },
+  "authors": [
+    {
+      "name": "Hactazia",
+      "email": "hactazia@gmail.com",
+      "website": "https://hactazia.fr/"
+    }
+  ],
+  "relations": [
+    {
+      "id": "nox.cck",
+      "type": "depends",
+      "version": ">=1.0.0"
+    }
+  ],
+  "constraints": [],
+  "entrypoints": {
+    "main": [
+      "Nox.Panels.Main"
+    ]
+  }
+}

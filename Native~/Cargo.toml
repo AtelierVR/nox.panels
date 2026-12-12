@@ -1,0 +1,43 @@
+[workspace]
+members = [".", "xtask"]
+resolver = "2"
+
+[package]
+name = "nox_panel"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0"
+description = "Native windows (Nox Panels) for Nox / Unity, D3D11 and Vulkan rendering"
+
+# The produced library is named `nox_panel` (nox_panel.dll / libnox_panel.so): that is the name
+# `Native.cs` loads from the C# side.
+[lib]
+name = "nox_panel"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+ash = { version = "0.38", default-features = false }
+once_cell = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"   # panics are caught at the FFI boundary (catch_unwind)
+strip = "symbols"
